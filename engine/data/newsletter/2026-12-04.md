@@ -9,49 +9,49 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-cover-img" href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate">OpenAI slapped with a human rights compl</a></h2>
+<h2 class="nl-title"><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/">3 Gemini holiday trends — and prompts to</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
 <div class="nl-rule"><span>2026.12.04 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">OpenAI is failing to prevent &#x27;human rights harms&#x27; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &#x27;failing to take adequate action to prevent or mitigate the human rights harms to […]</p>
+<p class="nl-lede">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp&#x27;&gt;See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.</p>
 
 <div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics">Will Congress hunt Jensen Huang for spor</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign">OpenAI just dropped the cost of Dots by </a></li><li><a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries">Google makes it easier to find your favo</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security">Bitcoin prices plunge after warnings of </a></h3>
-<p class="nl-sum">Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/">Nvidia CEO Jensen Huang’s credibility ta</a></h3>
+<p class="nl-sum">Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">Anthropic, OpenAI, and others push for u</a></h3>
-<p class="nl-sum">An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">Jensen Huang lied to Congress and should</a></h3>
+<p class="nl-sum">The Senate Banking Committee&#x27;s top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming">Google has a new game-making tool for ‘c</a></h3>
-<p class="nl-sum">Google is announcing a new experimental AI game-making tool called Pillowfort that&#x27;s designed for &#x27;co-creation with AI,&#x27; according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]</p>
+<h3 class="nl-h"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Introducing mid-conversation instruction</a></h3>
+<p class="nl-sum">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp&#x27;&gt;Update system instructions and tools mid-conversation while preserving your prompt cache.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test">My AI shopping agent failed me on Black </a></h3>
-<p class="nl-sum">Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person&#x27;s email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers&#x27; sites, and autonomously complete purchases once a human user approves […]</p>
+<h3 class="nl-h"><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/">The latest AI news we announced in Novem</a></h3>
+<p class="nl-sum">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp&#x27;&gt;Here are Google’s latest AI updates from November 2026</p>
 
 </div>
 </div>
