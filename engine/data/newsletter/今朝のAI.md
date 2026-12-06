@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-05
-vol: 134
+date: 2026-12-06
+vol: 135
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-cover-img" href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">DoorDash systems were hacked using ‘auto</a></h2>
+<h2 class="nl-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party">Brooklyn art space faces backlash after </a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.05 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.06 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using &#x27;automated AI tools,&#x27; and users who have had their information exposed have been directly contacted. &#x27;The user data impacted […]</p>
+<p class="nl-lede">Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir&#x27;s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/">Nvidia CEO Jensen Huang’s credibility ta</a></li><li><a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">Jensen Huang lied to Congress and should</a></li><li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Introducing mid-conversation instruction</a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI’s annualized revenue reportedly h</a></li><li><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">In new SEC filing, Nvidia faults its own</a></li><li><a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth">Trump is flip-flopping on Jensen Huang —</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI’s annualized revenue reportedly h</a></h3>
-<p class="nl-sum">Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</p>
+<h3 class="nl-h"><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">How to train your robot, with Odyssey CE</a></h3>
+<p class="nl-sum">We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">In new SEC filing, Nvidia faults its own</a></h3>
-<p class="nl-sum">Explaining why its quarterly report is late, the company pointed to a problem with the &#x27;tone at the top.&#x27;</p>
+<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">OpenAI and Anthropic found ‘weaknesses’ </a></h3>
+<p class="nl-sum">OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the &#x27;frontier SI companies&#x27; referred to […]</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/5/datasette-llm/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth">Trump is flip-flopping on Jensen Huang —</a></h3>
-<p class="nl-sum">President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang&#x27;s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been &#x27;nothing criminal, certainly.&#x27; Just one day earlier, Trump told The New York Times that &#x27;Republicans should […]</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0</a></h3>
+<p class="nl-sum">&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&#x27;https://github.com/datasette/datasette-llm/releases/tag/0.2a0&#x27;&gt;datasette-llm 0.2a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Installing Datasette Agent always pulls in the &lt;code&gt;datasette-llm&lt;/code&gt; dependency, which itself pulls in &lt;a href=&#x27;https://llm.datasette.io/&#x27;&gt;LLM&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;code&gt;datasette-llm&lt;/code&gt; now adds a &lt;code&gt;datasette llm&lt;/code&gt; sub-command to Datasette which makes all of</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat">AI video can now reframe reality, making</a></h3>
-<p class="nl-sum">AI-generated video isn&#x27;t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that&#x27;s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">Quoting Joint statement from OpenAI and </a></h3>
+<p class="nl-sum">&lt;blockquote cite=&#x27;https://openai.com/index/joint-statement-recent-advances-cryptography/&#x27;&gt;&lt;p&gt;In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and</p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.05 SAT &nbsp;·&nbsp; VOL.134</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.06 SUN &nbsp;·&nbsp; VOL.135</p>
 </div>
 </div>
 
