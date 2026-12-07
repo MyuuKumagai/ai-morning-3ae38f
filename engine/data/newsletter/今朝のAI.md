@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-06
-vol: 135
+date: 2026-12-07
+vol: 136
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-cover-img" href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party">Brooklyn art space faces backlash after </a></h2>
+<h2 class="nl-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">YouTube is demonetizing AI music</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.06 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.07 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir&#x27;s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]</p>
+<p class="nl-lede">YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It&#x27;s also launching a new likeness detection tool for flagging AI imitators that steal artists&#x27; voices. YouTube already had likeness detection for videos, […]</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI’s annualized revenue reportedly h</a></li><li><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">In new SEC filing, Nvidia faults its own</a></li><li><a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth">Trump is flip-flopping on Jensen Huang —</a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">How to train your robot, with Odyssey CE</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">OpenAI and Anthropic found ‘weaknesses’ </a></li><li><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">How to train your robot, with Odyssey CE</a></h3>
-<p class="nl-sum">We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]</p>
+<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">Apple could build an App Store for AI ag</a></h3>
+<p class="nl-sum">We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg&#x27;s Mark Gurman suggests the company might go further, essentially bundling […]</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">OpenAI and Anthropic found ‘weaknesses’ </a></h3>
-<p class="nl-sum">OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the &#x27;frontier SI companies&#x27; referred to […]</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">Attorney General Todd Blanche doesn’t th</a></h3>
+<p class="nl-sum">The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/5/datasette-llm/"><span class="nl-noimg">Simon Willison</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0</a></h3>
-<p class="nl-sum">&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&#x27;https://github.com/datasette/datasette-llm/releases/tag/0.2a0&#x27;&gt;datasette-llm 0.2a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Installing Datasette Agent always pulls in the &lt;code&gt;datasette-llm&lt;/code&gt; dependency, which itself pulls in &lt;a href=&#x27;https://llm.datasette.io/&#x27;&gt;LLM&lt;/a&gt;.&lt;/p&gt; &lt;p&gt;&lt;code&gt;datasette-llm&lt;/code&gt; now adds a &lt;code&gt;datasette llm&lt;/code&gt; sub-command to Datasette which makes all of</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">Vibe-coding startup Anything shuts down </a></h3>
+<p class="nl-sum">Anything is recommending that its app-building customers migrate to rival Replit.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"><span class="nl-noimg">Simon Willison</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">Quoting Joint statement from OpenAI and </a></h3>
-<p class="nl-sum">&lt;blockquote cite=&#x27;https://openai.com/index/joint-statement-recent-advances-cryptography/&#x27;&gt;&lt;p&gt;In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/">SNL lampoons the ‘bipartisan whoopass’ o</a></h3>
+<p class="nl-sum">This was probably inevitable.</p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.06 SUN &nbsp;·&nbsp; VOL.135</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.07 MON &nbsp;·&nbsp; VOL.136</p>
 </div>
 </div>
 
