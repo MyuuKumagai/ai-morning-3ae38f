@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-07
-vol: 136
+date: 2026-12-08
+vol: 137
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-cover-img" href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">YouTube is demonetizing AI music</a></h2>
+<h2 class="nl-title"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/">Join Google and Kaggle’s new AI Evaluati</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.07 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.08 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It&#x27;s also launching a new likeness detection tool for flagging AI imitators that steal artists&#x27; voices. YouTube already had likeness detection for videos, […]</p>
+<p class="nl-lede">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp&#x27;&gt;Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">How to train your robot, with Odyssey CE</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">OpenAI and Anthropic found ‘weaknesses’ </a></li><li><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0</a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">Apple could build an App Store for AI ag</a></li><li><a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">Attorney General Todd Blanche doesn’t th</a></li><li><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">Vibe-coding startup Anything shuts down </a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">Apple could build an App Store for AI ag</a></h3>
-<p class="nl-sum">We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg&#x27;s Mark Gurman suggests the company might go further, essentially bundling […]</p>
+<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">Nvidia, Microsoft, and OpenAI team up to</a></h3>
+<p class="nl-sum">OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing &#x27;Interoperable Context&#x27; standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">Attorney General Todd Blanche doesn’t th</a></h3>
-<p class="nl-sum">The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.</p>
+<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia">Welcome to the age of AI paranoia</a></h3>
+<p class="nl-sum">Hollywood has increasingly embraced AI, but many people have made it clear that they won&#x27;t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren&#x27;t open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn&#x27;t […]</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">Vibe-coding startup Anything shuts down </a></h3>
-<p class="nl-sum">Anything is recommending that its app-building customers migrate to rival Replit.</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI Smells &amp; How to Avoid Them</a></h3>
+<p class="nl-sum">&lt;p&gt;&lt;strong&gt;&lt;a href=&#x27;https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb&#x27;&gt;LLM UI Smells &amp;amp; How to Avoid Them&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; Everyone is familiar with the tells of LLM-generated text - &#x27;worth naming&#x27;, &#x27;No X, no Y&#x27;, &#x27;that&#x27;s why X mattered&#x27;, &lt;a href=&#x27;https://tools.simonwillison.net/llm-cliche-highlighter&#x27;&gt;etc&lt;/a&gt;. The more you lean into tools like Claude to help with UI design the more</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/"><img src="https://static.simonwillison.net/static/2026/datasette-llm-ui.webp" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/">SNL lampoons the ‘bipartisan whoopass’ o</a></h3>
-<p class="nl-sum">This was probably inevitable.</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/">datasette-llm 0.3a0</a></h3>
+<p class="nl-sum">&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&#x27;https://github.com/datasette/datasette-llm/releases/tag/0.3a0&#x27;&gt;datasette-llm 0.3a0&lt;/a&gt;&lt;/p&gt; &lt;blockquote&gt; &lt;ul&gt; &lt;li&gt;Users with the new &lt;code&gt;manage-llm-models&lt;/code&gt; permission can choose the default model for each purpose, and which models are allowed or blocked, at &lt;code&gt;/-/llm&lt;/code&gt;. Settings in &lt;code&gt;datasette.yaml&lt;/code&gt; take priority. Changes are stored in</p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.07 MON &nbsp;·&nbsp; VOL.136</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.08 TUE &nbsp;·&nbsp; VOL.137</p>
 </div>
 </div>
 
