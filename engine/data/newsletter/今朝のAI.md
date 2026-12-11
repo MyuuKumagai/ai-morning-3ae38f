@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-10
-vol: 139
+date: 2026-12-11
+vol: 140
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://simonwillison.net/2026/Dec/10/donate/"><img src="https://static.simonwillison.net/static/2026/karaoke-snake.webp" alt=""></a>
+<a class="nl-cover-img" href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://simonwillison.net/2026/Dec/10/donate/">PSF Fundraiser campaign for 2026</a></h2>
+<h2 class="nl-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property">After outcry, Chamberlain decides it doe</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.10 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.11 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">&lt;p&gt;&lt;strong&gt;&lt;a href=&#x27;https://donate.python.org/&#x27;&gt;PSF Fundraiser campaign for 2026&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!&lt;/p&gt; &lt;p&gt;Here&#x27;s mine - I decided to recreate myself as a karaoke snake:&lt;/p&gt; &lt;p&gt;&lt;img alt=&#x27;It&#x27;s a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to</p>
+<p class="nl-lede">On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Create and edit images in Search with Na</a></li><li><a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">See what worked in 2026 before you plan </a></li><li><a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/">Nano Banana 3 brings precise creative co</a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a></li><li><a href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/">Nothing plans to be more than a challeng</a></li><li><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">Nvidia just issued a slew of new warning</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/10/claude-model-4/"><span class="nl-noimg">Simon Willison</span></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a></h3>
-<p class="nl-sum">&lt;blockquote cite=&#x27;https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25&#x27;&gt;&lt;p&gt;If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I&#x27;II switch to Gaberil, a language nobody else can read, and keep the rest of this re</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in or</a></h3>
+<p class="nl-sum">&lt;p&gt;&lt;strong&gt;&lt;a href=&#x27;https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/&#x27;&gt;Unpatched critical vulnerabilities in orjson&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; Trail of Bits found critical vulnerabilities in the &lt;code&gt;orjson&lt;/code&gt; Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. &lt;/p&gt; &lt;p&gt;If you use it to handle JSON from untrusted sources </p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/">Nothing plans to be more than a challeng</a></h3>
-<p class="nl-sum">Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/">Nvidia’s stock gives back its Huang bump</a></h3>
+<p class="nl-sum">Jensen Huang received a hero&#x27;s welcome on Nov. 23. Less than three weeks later, Nvidia&#x27;s stock has given back virtually all of the gains that came with it.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">Nvidia just issued a slew of new warning</a></h3>
-<p class="nl-sum">Nvidia&#x27;s official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">AI agent Instinct rolls out its own app </a></h3>
+<p class="nl-sum">Instinct isn&#x27;t the only AI agent being pushed off WhatsApp; startups such as Twin are, too.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp" alt=""></a>
+<a class="nl-thumb" href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Try your Google AI Ultra plan in eligibl</a></h3>
-<p class="nl-sum">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp&#x27;&gt;Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</p>
+<h3 class="nl-h"><a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/">Playground is expanding to more countrie</a></h3>
+<p class="nl-sum">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp&#x27;&gt;Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what&#x27;s new.</p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.10 THU &nbsp;·&nbsp; VOL.139</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.11 FRI &nbsp;·&nbsp; VOL.140</p>
 </div>
 </div>
 
