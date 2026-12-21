@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-20
-vol: 148
+date: 2026-12-21
+vol: 149
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-cover-img" href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review">The year AI got better, and the backlash</a></h2>
+<h2 class="nl-title"><a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">Timothée Chalamet closes SNL with a plea</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.20 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.21 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</p>
+<p class="nl-lede">Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT</a></li><li><a href="https://openai.com/index/introducing-gpt-live-1-2">Introducing GPT-Live-1.2 with full-duple</a></li><li><a href="https://openai.com/business/customer-stories/qodo">Qodo reviews code 1.5x as fast with 50% </a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">FAA whistleblower says AI rollout is lea</a></li><li><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">Is Anthropic restricting AI research for</a></li><li><a href="https://simonwillison.net/2026/Dec/19/datasette-io/">How datasette.io (and the Datasette adve</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">FAA whistleblower says AI rollout is lea</a></h3>
-<p class="nl-sum">An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">a16z’s Martin Casado has been so success</a></h3>
+<p class="nl-sum">Martin Casado has gone so all-in on AI that he&#x27;s building a persistent world inspired by Westworld, and he&#x27;s turned his house over to Grokbot and letting it build a &#x27;Weird Science&#x27; home.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">Is Anthropic restricting AI research for</a></h3>
-<p class="nl-sum">Anthropic said, &#x27;We expect this approach to be unpopular.&#x27;</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">‘Dune’ director says ‘there’s no AI in t</a></h3>
+<p class="nl-sum">&#x27;If it replaces human creativity, then there&#x27;s a problem.&#x27;</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/19/datasette-io/"><span class="nl-noimg">Simon Willison</span></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/19/datasette-io/">How datasette.io (and the Datasette adve</a></h3>
-<p class="nl-sum">&lt;p&gt;&lt;strong&gt;&lt;a href=&#x27;https://datasette.io/videos/day-19-how-datasette-io-works&#x27;&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; I behind-the-scenes look at how &lt;a href=&#x27;https://datasette.io/&#x27;&gt;datasette.io&lt;/a&gt; runs on top of Datasette, how the new &lt;a href=&#x27;https://datasette.io/advent&#x27;&gt;Advent calendar&lt;/a&gt; works, and how the video tra</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">US Senate passes new chip export control</a></h3>
+<p class="nl-sum">The House could take up the bill on Monday.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"><span class="nl-noimg">Simon Willison</span></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">Quoting Maciej Cegłowski</a></h3>
-<p class="nl-sum">&lt;blockquote cite=&#x27;https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm&#x27;&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social scie</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">The &lt;datasette-lite&gt; Web Component (Data</a></h3>
+<p class="nl-sum">&lt;p&gt;&lt;strong&gt;&lt;a href=&#x27;https://datasette.io/videos/day-20-datasette-lite-web-component&#x27;&gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href=&#x27;https://lite.datasette.io/&#x27;&gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly - see &lt;a href=&#x27;https://datasette.io/videos/day-4-datasette-lite&#x27;&gt;this previous video&lt;/a&gt; for more on </p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.20 SUN &nbsp;·&nbsp; VOL.148</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.21 MON &nbsp;·&nbsp; VOL.149</p>
 </div>
 </div>
 
