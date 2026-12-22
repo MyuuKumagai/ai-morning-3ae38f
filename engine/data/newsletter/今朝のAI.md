@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-21
-vol: 149
+date: 2026-12-22
+vol: 150
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-cover-img" href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"><span class="nl-noimg">OpenAI</span></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">Timothée Chalamet closes SNL with a plea</a></h2>
+<h2 class="nl-title"><a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra">Hebbia gets the right answer in 40% fewe</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.21 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.22 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</p>
+<p class="nl-lede">With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">FAA whistleblower says AI rollout is lea</a></li><li><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">Is Anthropic restricting AI research for</a></li><li><a href="https://simonwillison.net/2026/Dec/19/datasette-io/">How datasette.io (and the Datasette adve</a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">a16z’s Martin Casado has been so success</a></li><li><a href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">‘Dune’ director says ‘there’s no AI in t</a></li><li><a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">US Senate passes new chip export control</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://openai.com/index/gpt-ada-physics"><span class="nl-noimg">OpenAI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">a16z’s Martin Casado has been so success</a></h3>
-<p class="nl-sum">Martin Casado has gone so all-in on AI that he&#x27;s building a persistent world inspired by Westworld, and he&#x27;s turned his house over to Grokbot and letting it build a &#x27;Weird Science&#x27; home.</p>
+<h3 class="nl-h"><a href="https://openai.com/index/gpt-ada-physics">GPT-Ada helps physicists make progress o</a></h3>
+<p class="nl-sum">In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://openai.com/index/introducing-gpt-6-2-cyber"><span class="nl-noimg">OpenAI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">‘Dune’ director says ‘there’s no AI in t</a></h3>
-<p class="nl-sum">&#x27;If it replaces human creativity, then there&#x27;s a problem.&#x27;</p>
+<h3 class="nl-h"><a href="https://openai.com/index/introducing-gpt-6-2-cyber">Introducing GPT‑6.2 Cyber and cyber-crit</a></h3>
+<p class="nl-sum">Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"><span class="nl-noimg">TechCrunch AI</span></a>
+<a class="nl-thumb" href="https://openai.com/index/voyager"><span class="nl-noimg">OpenAI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">US Senate passes new chip export control</a></h3>
-<p class="nl-sum">The House could take up the bill on Monday.</p>
+<h3 class="nl-h"><a href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a></h3>
+<p class="nl-sum">OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"><span class="nl-noimg">Simon Willison</span></a>
+<a class="nl-thumb" href="https://openai.com/index/next-generation-game-development"><span class="nl-noimg">OpenAI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">The &lt;datasette-lite&gt; Web Component (Data</a></h3>
-<p class="nl-sum">&lt;p&gt;&lt;strong&gt;&lt;a href=&#x27;https://datasette.io/videos/day-20-datasette-lite-web-component&#x27;&gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href=&#x27;https://lite.datasette.io/&#x27;&gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly - see &lt;a href=&#x27;https://datasette.io/videos/day-4-datasette-lite&#x27;&gt;this previous video&lt;/a&gt; for more on </p>
+<h3 class="nl-h"><a href="https://openai.com/index/next-generation-game-development">The next generation of game development</a></h3>
+<p class="nl-sum">OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.21 MON &nbsp;·&nbsp; VOL.149</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.22 TUE &nbsp;·&nbsp; VOL.150</p>
 </div>
 </div>
 
