@@ -1,7 +1,7 @@
 ---
 type: ai-newsletter
-date: 2026-12-29
-vol: 157
+date: 2026-12-30
+vol: 158
 cssclasses: [newsletter]
 tags: [jibun-ai, ai-news, newsletter]
 ---
@@ -9,53 +9,53 @@ tags: [jibun-ai, ai-news, newsletter]
 <div class="nl">
 
 <div class="nl-cover">
-<a class="nl-cover-img" href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp" alt=""></a>
+<a class="nl-cover-img" href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-cover-text">
 <p class="nl-cat nl-3">未来 — TOP STORY</p>
-<h2 class="nl-title"><a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/">6 ways to stick to your 2027 resolutions</a></h2>
+<h2 class="nl-title"><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/">60 of our biggest announcements in 2026</a></h2>
 </div>
 </div>
 
 <div class="nl-main">
-<div class="nl-rule"><span>2026.12.29 · 毎朝9時ごろ更新</span></div>
+<div class="nl-rule"><span>2026.12.30 · 毎朝9時ごろ更新</span></div>
 <div class="nl-content">
-<p class="nl-lede">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp&#x27;&gt;See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.</p>
+<p class="nl-lede">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp&#x27;&gt;A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.</p>
 
-<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://simonwillison.net/2026/Dec/27/git-repos-static/">Publishing Git repos with a static site </a></li><li><a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">You Can&amp;#x27;t Force People to Fix Things: An</a></li><li><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">Trump warns Republicans that chip export</a></li></ul></div>
+<div class="nl-back"><p class="nl-cat">昨日の分</p><ul><li><a href="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026">The year AI broke our faith in the writt</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win">The AI race to where?</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">I’m ready to hand my inbox over to AI</a></li></ul></div>
 <div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/30/amos-wenger/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026">The year AI broke our faith in the writt</a></h3>
-<p class="nl-sum">AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you&#x27;ve never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">Quoting Amos Wenger</a></h3>
+<p class="nl-sum">&lt;blockquote cite=&#x27;https://fasterthanli.me/articles/where-to-find-me-2027&#x27;&gt;&lt;p&gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.&lt;/p&gt; &lt;p&gt;For me, it feels like I’ve graduated to a new level of agency.&lt;/p&gt; &lt;p&gt;I never w</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://simonwillison.net/2026/Dec/30/jarvis/"><span class="nl-noimg">Simon Willison</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win">The AI race to where?</a></h3>
-<p class="nl-sum">Whatever it is we&#x27;re trying to achieve with AI, it feels like we&#x27;re not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]</p>
+<h3 class="nl-h"><a href="https://simonwillison.net/2026/Dec/30/jarvis/">Jarvis</a></h3>
+<p class="nl-sum">&lt;p&gt;Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models &lt;em&gt;and sends to the printer&lt;/em&gt;, is the most Tony Stark Jarvis experience I&#x27;ve ever had.&lt;/p&gt; &lt;p&gt;Tags: &lt;a href=&#x27;https://simonwillison.net/tags/generative-ai&#x27;&gt;generative-ai&lt;/a&gt;, &lt;a href=&#x27;https://simonwillison.net/tags/openai&#x27;&gt;openai&lt;/a&gt;, &lt;a href=&#x27;https://simonwillison.net/</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"><span class="nl-noimg">TechCrunch AI</span></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">I’m ready to hand my inbox over to AI</a></h3>
-<p class="nl-sum">I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I&#x27;m signed right back up. Managing an inbox is a chore that&#x27;s rarely worth the effort. But I think the time is near […]</p>
+<h3 class="nl-h"><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/">Meta has been selling a sunny story abou</a></h3>
+<p class="nl-sum">If you think anything is private anymore, ask Alexandr Wang how his day is going.</p>
 
 </div>
 </div><div class="nl-row">
-<a class="nl-thumb" href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100" alt=""></a>
+<a class="nl-thumb" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp" alt=""></a>
 <div class="nl-body">
 <p class="nl-cat nl-3">未来</p>
-<h3 class="nl-h"><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">Trump refuses to sign tougher AI export </a></h3>
-<p class="nl-sum">President Donald Trump says he won&#x27;t sign an export control bill limiting China&#x27;s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is &#x27;misguided&#x27; and will do &#x27;serious damage to our relationship with China.&#x27; […]</p>
+<h3 class="nl-h"><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">The latest AI news we announced in Decem</a></h3>
+<p class="nl-sum">&lt;img src=&#x27;https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp&#x27;&gt;Here are Google’s latest AI updates from December 2026</p>
 
 </div>
 </div>
-<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.29 TUE &nbsp;·&nbsp; VOL.157</p>
+<p class="nl-foot">YOUTUBE 6CH · NEWS 7SOURCES &nbsp;—&nbsp; 2026.12.30 WED &nbsp;·&nbsp; VOL.158</p>
 </div>
 </div>
 
